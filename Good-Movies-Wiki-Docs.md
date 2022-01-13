@@ -22,20 +22,30 @@ Good Movies MVP Features List
 3. Hosting on Heroku
 
 4. Movies
-    * User can view movie title, producer, director, main actors.
-    * User can give a star rating of the movie.
+    * user can click movie to view movie details
+    * user can view movies
 
 5. Movie shelves (My Movies)
     * User can click on a specific movie to view the individual movie's detail page.
     * User profile can have individual movie shelf of stored movies to watch, and have watched.
+    * User can view own shelf 
+    * User can create/update shelf
+    * User can delete shelf
+    * user can add movie to shelf
 
 6. Reviews
     * User can write and post a review.
     * User can delete/edit created reviews.
+    * User can view movie reviews.
 
-7. Watched Status (will watch, have watched, currently watching)
+7. Watched Status
     * User will have access to check box watched movies.
-    * User will be able to add movie to movie shelf.
+    * user can uncheck watched status
+
+6. Ratings
+    * User can write and post a ratings.
+    * User can delete/edit created ratings.
+    * User can view movie ratings.
 
 8. Bonus Features
     * Bonus: Search across multiple models
