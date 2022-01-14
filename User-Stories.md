@@ -1,11 +1,12 @@
-**1. Sign-up**
-* As an unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can access GoodMovies.
+# Authentication
+   **1. Sign-up**
+     * As an unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can access GoodMovies.
 
-Acceptance Criteria:
-* When I sign up, then I will use my name, username, email, and password with confirmed password.
-* When I sign up successfully, I will be automatically logged in.
-* When I sign up with an incorrect password, I will receive an error message for non-matching passwords.
-* When I sign up with an existing email address, I will receive an error message saying "email exists."
+    Acceptance Criteria:
+     * When I sign up, then I will use my name, username, email, and password with confirmed password.
+     * When I sign up successfully, I will be automatically logged in.
+     * When I sign up with an incorrect password, I will receive an error message for non-matching passwords.
+     * When I sign up with an existing email address, I will receive an error message saying "email exists."
 
 **2. Login**
 * As an authorized user, I want to be able to log into GoodMovies, so that I can access my profile.
