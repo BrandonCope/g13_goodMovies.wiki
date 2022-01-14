@@ -1,6 +1,7 @@
 # GoodMovies API Documentation 
 ## Movies page
    A logged-in user may change the status of a movie to watched or unwatched without causing a refresh or redirect.
+     * POST
      * POST /movies/:id/watched
      * DELETE /movies/:id/watched
 
