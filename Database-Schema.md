@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/BrandonCope/g13_goodMovies/tree/main/Diagram/Screen%20Shot%202022-01-13%20at%203.59.54%20PM.png)
