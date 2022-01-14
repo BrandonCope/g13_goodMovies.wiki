@@ -22,21 +22,21 @@ Acceptance Criteria:
 * As an authorized user, I want to be able to log out of GoodMovies, so that I can prevent unauthorized access of my profile.
 
 Acceptance Criteria:
+* When I log out of my account, I will be redirected to the log-in page.
 
-
-**5. Main Movies Page**
+**5. Movies Page(s)**
 * As a logged-in user, I want to be able to view a list of movies, so that I can discover and check out new movies.
 
 Acceptance Criteria:
 * As a logged-in user, when I click on an individual movie, then I will be redirected to the individual movie page.
 * When I am on the individual movie page, then I can see details about that particular movie.
-
+* When I am on an individual movie page, then I can access "watched" status, movie shelves, reviews, and ratings for that movie. 
 
 **6. Create Shelf**
 * As a logged-in user, I want to be able to create a new movie shelf, so that I can categorize my movies to my liking.
 
 Acceptance Criteria:
-
+* When I create a new shelf, I will 
 
 7. View Shelf
 * As a logged-in user, I want to be able to view my movie shelf, so that I can view movies by my custom categories.
