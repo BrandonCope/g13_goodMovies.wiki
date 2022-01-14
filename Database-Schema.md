@@ -1,1 +1,0 @@
-[[/home/mia/coding_JS/groupProject/g13_goodMovies/Diagram/Screen Shot 2022-01-13 at 3.59.54 PM.png|DATABASE SCHEMA]]
