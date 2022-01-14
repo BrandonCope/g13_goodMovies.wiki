@@ -1,1 +1,0 @@
-(file:///Users/katkametlickova/Desktop/Screen%20Shot%202022-01-14%20at%2010.18.26%20AM.png)
