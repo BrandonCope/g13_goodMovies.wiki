@@ -1,7 +1,7 @@
 * Sign-Up Page
    - This page displays the sign-up form.
-     GET /sign-up
-     POST /sign-up
+* GET /sign-up
+* POST /sign-up
 
 * Log-in Page
    - This page displays the log-in  form.
