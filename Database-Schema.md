@@ -1,1 +1,1 @@
-[DB](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/Screen%20Shot%202022-01-14%20at%2010.49.08%20AM.png)/blob/main/Diagram/Screen%20Shot%202022-01-14%20at%2010.52.06%20AM.png?raw=true)
+![DB](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/Screen%20Shot%202022-01-14%20at%2010.49.08%20AM.png)
