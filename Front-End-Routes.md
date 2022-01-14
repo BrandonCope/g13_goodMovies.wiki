@@ -13,6 +13,8 @@
 * Home page
    - This page display a list of movies to add to watched table, and view movie details page.
       - GET /
+        -API routes
+          - watched
 
 
 * Shelves Page
