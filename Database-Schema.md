@@ -1,1 +1,0 @@
-![DB Schema](/home/mia/coding_JS/groupProject/g13_goodMovies/Diagram/GoodMovies_db.png)
