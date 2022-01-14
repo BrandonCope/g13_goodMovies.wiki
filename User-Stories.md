@@ -1,14 +1,15 @@
-# Authentication
-   ## **1. Sign-up**
-     * As an unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can access GoodMovies.
+# GoodMovies User Stories
+## Authentication
+### 1. Sign-up
+*As an unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can access GoodMovies.
 
-    Acceptance Criteria:
-     * When I sign up, then I will use my name, username, email, and password with confirmed password.
-     * When I sign up successfully, I will be automatically logged in.
-     * When I sign up with an incorrect password, I will receive an error message for non-matching passwords.
-     * When I sign up with an existing email address, I will receive an error message saying "email exists."
+Acceptance Criteria:
+* When I sign up, then I will use my name, username, email, and password with confirmed password.
+* When I sign up successfully, I will be automatically logged in.
+* When I sign up with an incorrect password, I will receive an error message for non-matching passwords.
+* When I sign up with an existing email address, I will receive an error message saying "email exists."
 
-**2. Login**
+###**2. Login**
 * As an authorized user, I want to be able to log into GoodMovies, so that I can access my profile.
 
 Acceptance Criteria:
@@ -17,30 +18,36 @@ Acceptance Criteria:
 * When I log in with an incorrect password, I will receive an error message saying "invalid login."
 
 
-**3. Demo User**
+###**3. Demo User**
 * As an unauthorized/unregistered user, I want to be able to visit GoodMovies as a guest user, so that I can test the site's features and functionality without logging in or signing up.
 
 Acceptance Criteria:
 * When I click on a "Demo User" button, I will have authorized user permissions.
 
 
-**4. Logout**
+###**4. Logout**
 * As an authorized user, I want to be able to log out of GoodMovies, so that I can prevent unauthorized access of my profile.
 
 Acceptance Criteria:
 * When I log out of my account, I will be redirected to the log-in page.
 
-
-**5. Movies Page(s)**
+## Movies Pages
+###1. Main Movies Page**
 * As a logged-in user, I want to be able to view a list of movies, so that I can discover and check out new movies.
 
 Acceptance Criteria:
 * When I am on the main movies page, I will see the movie image, title, year and director, along with a drop-down to select our custom shelves and watched status select box.
 * As a logged-in user, when I click on an individual movie, then I will be redirected to the individual movie page.
+
+
+###2. View Movie Page**
+* As a logged-in user, I want to be able to view a list of movies
+
+Acceptance Criteria:
 * When I am on the individual movie page, then I can see details about that particular movie.
 * When I am on an individual movie page, then I can access that movie's "watched" status, movie shelf/shelves, reviews, and ratings. 
 
-
+## My Shelves
 **6. Create Shelf**
 * As a logged-in user, I want to be able to create a new movie shelf, so that I can categorize my movies to my liking.
 
