@@ -1,5 +1,5 @@
 # Authentication
-   **1. Sign-up**
+   ## **1. Sign-up**
      * As an unauthorized user, I want to be able to sign up for the website via a sign-up form, so that I can access GoodMovies.
 
     Acceptance Criteria:
