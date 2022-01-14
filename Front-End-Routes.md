@@ -17,6 +17,7 @@
 
 * Shelves Page
    - This page displays my custom titled shelves, where I can add/edit/delete shelf, remove movies from shelf, and add to watched table.
+      - GET /shelf/new
       - GET /shelf/:id
 
 
@@ -28,4 +29,8 @@
 * Individual Movie Page
    - This page displays movie details, user can add to custom shelf, leave a rating, and create a review.
       - GET /movie/:id
+         - API routes
+           - review
+           - rating
+
 
