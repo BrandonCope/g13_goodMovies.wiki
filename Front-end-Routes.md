@@ -1,3 +1,5 @@
+#Good Movies Front-end Routes
+
 * Sign-Up Page
    - This page displays the sign-up form.
       - GET /sign-up
