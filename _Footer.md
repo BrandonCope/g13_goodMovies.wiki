@@ -5,3 +5,5 @@
 * [Routes--front-end](https://github.com/BrandonCope/g13_goodMovies/wiki/Front-End-Routes)
 * [User Stories](https://github.com/BrandonCope/g13_goodMovies/wiki/User-Stories)
 * [Wireframes](https://github.com/BrandonCope/g13_goodMovies/wiki/Wireframes)
+
+* [Production README](https://github.com/BrandonCope/g13_goodMovies/blob/main/README.md)
