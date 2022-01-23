@@ -1,5 +1,4 @@
-Welcome to the g13_goodMovies wiki!
-Good Movies MVP Features List
+# Good Movies MVP Features List
 
 1. New account creation, login, and guest/demo login
     * User can create user, log in, and log out
