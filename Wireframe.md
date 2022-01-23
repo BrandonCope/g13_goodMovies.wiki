@@ -1,1 +1,7 @@
 ![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
+![wireframe1](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide1.JPG)
