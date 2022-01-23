@@ -18,7 +18,7 @@
 ***
 
 ![wireframe6](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide6.JPG)
-*
+
 ***
 
 ![wireframe7](https://github.com/BrandonCope/g13_goodMovies/blob/main/Diagram/goodMoviesWireframe/Slide7.JPG)
